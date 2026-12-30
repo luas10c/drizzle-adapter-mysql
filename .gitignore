@@ -1,0 +1,14 @@
+node_modules
+
+coverage
+
+dist
+
+.DS_Store
+
+.eslintcache
+
+*.tsbuildinfo
+
+.env*
+!.env.example
