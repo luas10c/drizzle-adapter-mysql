@@ -1,7 +1,7 @@
 {
   "name": "drizzle-adapter-mysql",
   "description": "Modern MySQL adapter for Drizzle ORM with Node.js 22+ support",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "type": "module",
   "exports": {
     ".": {
